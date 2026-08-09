@@ -19,3 +19,12 @@ Status: 204 No Content
 ## 5. Verify Deletion
 Method: GET  
 Status: 404 Not Found
+## Student Registration
+
+First registration:
+Status: 201 Created
+
+Second registration:
+Status: 409 Conflict
+
+409 Conflict means the username already exists, so the server prevents creating a duplicate student.
